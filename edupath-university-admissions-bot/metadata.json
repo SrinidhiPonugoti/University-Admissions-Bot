@@ -1,0 +1,8 @@
+{
+  "name": "EduPath University Admissions Bot",
+  "description": "A comprehensive AI-driven platform for prospective students to explore university programs, track applications, find scholarships, and receive personalized admissions guidance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
